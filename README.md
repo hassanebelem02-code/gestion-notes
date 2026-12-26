@@ -1,0 +1,47 @@
+# Gestion des notes des étudiants d'un institut
+
+Projet de Conception Orientée Objet et Programmation Java - Groupe 3 - 2026-2027
+
+Application de bureau Java (Swing) : étudiants, classes, matières, évaluations, notes,
+relevés, classement et statistiques.
+
+## Prérequis
+
+- JDK 11 ou supérieur
+
+## Lancement
+
+Depuis la racine du projet :
+
+```
+javac -encoding UTF-8 -d out -sourcepath src src/Main.java
+java -cp out Main
+```
+
+## Comptes de test
+
+| Rôle | Identifiant | Mot de passe |
+|---|---|---|
+| Administrateur de la scolarité | `admin` | `admin123` |
+| Enseignant | `prof` | `prof123` |
+
+## Données
+
+Au premier lancement, des données fictives de démonstration sont créées dans
+`data/notes.dat`. Supprimer le dossier `data` pour repartir de zéro.
+
+## Organisation du code
+
+| Package | Rôle |
+|---|---|
+| `presentation` | interfaces graphiques |
+| `metier` | classes métier et calculs |
+| `dao` | sauvegarde et chargement (sérialisation) |
+
+## Règles de gestion
+
+- Toute note est comprise entre 0 et 20.
+- Moyenne d'une matière : devoir coefficient 1, examen coefficient 2.
+- Moyenne générale : pondérée par les coefficients des matières évaluées.
+- Une seule note par étudiant et par évaluation.
+- Admis si la moyenne générale est supérieure ou égale à 10.

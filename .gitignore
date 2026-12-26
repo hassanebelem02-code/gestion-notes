@@ -1,0 +1,7 @@
+out/
+data/
+data_ancien/
+src_ancien/
+*.class
+*.docx
+*.zip
