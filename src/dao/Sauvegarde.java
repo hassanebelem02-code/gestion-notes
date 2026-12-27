@@ -41,8 +41,8 @@ public class Sauvegarde {
     /** Comptes de test et données fictives de démonstration. */
     private Donnees donneesDeDepart() {
         Donnees donnees = new Donnees();
-        donnees.getUtilisateurs().add(new Administrateur(1, "Admin", "Scolarite", "admin", "admin123"));
-        Enseignant prof = new Enseignant(2, "Enseignant", "Test", "prof", "prof123");
+        donnees.getUtilisateurs().add(new Administrateur(1, "Administration", "Scolarite", "admin", "groupe3"));
+        Enseignant prof = new Enseignant(2, "Enseignant", "Test", "Kaboré", "Tanguy01");
         donnees.getUtilisateurs().add(prof);
 
         Matiere java = matiere(donnees, "JAVA", "Programmation Java", 3, prof);
@@ -53,12 +53,12 @@ public class Sauvegarde {
         Classe info = classe(donnees, "L1INFO", "Informatique", java, reseau);
         Classe mkt = classe(donnees, "L1MKT", "Marketing", marketing, com);
 
-        Etudiant fatou = new Etudiant("M101", "OUEDRAOGO", "Fatou", LocalDate.of(2006, 3, 15), info);
-        Etudiant ali = new Etudiant("M102", "SANOU", "Ali", LocalDate.of(2005, 7, 2), info);
-        Etudiant marie = new Etudiant("M201", "ZONGO", "Marie", LocalDate.of(2006, 1, 20), mkt);
-        Etudiant paul = new Etudiant("M202", "NIKIEMA", "Paul", LocalDate.of(2005, 11, 8), mkt);
-
+              Etudiant fatou = new Etudiant("24IST-02/2144", "BELEM", "Hassane", LocalDate.of(2006, 3, 15), info);
+        Etudiant ali = new Etudiant("24IST-02/2152", "DIARRA", "Issa", LocalDate.of(2005, 7, 2), info);
+        Etudiant marie = new Etudiant("24IST-02/2318", "YAOGO", "Charles", LocalDate.of(2006, 1, 20), mkt);
+        Etudiant paul = new Etudiant("24IST-02/1942", "COMPAORÉ", "Inoussa", LocalDate.of(2005, 11, 8), mkt);
         // notes : devoir puis examen
+
         evaluer(donnees, java, info, fatou, 12, 15, ali, 8, 11);
         evaluer(donnees, reseau, info, fatou, 9, 9, ali, 16, 13);
         evaluer(donnees, marketing, mkt, marie, 16, 16, paul, 6, 9);
@@ -84,6 +84,7 @@ public class Sauvegarde {
     private void evaluer(Donnees donnees, Matiere m, Classe c,
             Etudiant e1, double devoir1, double examen1,
             Etudiant e2, double devoir2, double examen2) {
+                
         LocalDate date = LocalDate.of(2026, 12, 1);
         int id = donnees.getEvaluations().size() + 1;
         Evaluation devoir = new Devoir(id, "Devoir " + m.getIntitule(), date, Periode.SEMESTRE_1, m, c);
