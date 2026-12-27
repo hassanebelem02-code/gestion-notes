@@ -53,16 +53,24 @@ public class Sauvegarde {
         Classe info = classe(donnees, "L1INFO", "Informatique", java, reseau);
         Classe mkt = classe(donnees, "L1MKT", "Marketing", marketing, com);
 
-              Etudiant fatou = new Etudiant("24IST-02/2144", "BELEM", "Hassane", LocalDate.of(2006, 3, 15), info);
+        Etudiant fatou = new Etudiant("24IST-02/2144", "BELEM", "Hassane", LocalDate.of(2006, 3, 15), info);
         Etudiant ali = new Etudiant("24IST-02/2152", "DIARRA", "Issa", LocalDate.of(2005, 7, 2), info);
         Etudiant marie = new Etudiant("24IST-02/2318", "YAOGO", "Charles", LocalDate.of(2006, 1, 20), mkt);
         Etudiant paul = new Etudiant("24IST-02/1942", "COMPAORÉ", "Inoussa", LocalDate.of(2005, 11, 8), mkt);
-        // notes : devoir puis examen
+        Etudiant sheida = new Etudiant("24IST-02/1223", "COULIBALY", "Sheïda", LocalDate.of(2005, 5, 10), info);
 
+        // notes : devoir puis examen
         evaluer(donnees, java, info, fatou, 12, 15, ali, 8, 11);
         evaluer(donnees, reseau, info, fatou, 9, 9, ali, 16, 13);
         evaluer(donnees, marketing, mkt, marie, 16, 16, paul, 6, 9);
         evaluer(donnees, com, mkt, marie, 10, 13, paul, 7, 7);
+
+        // notes de Sheïda : 10 en Java, 13 en Réseaux
+        for (Evaluation ev : donnees.getEvaluations()) {
+            if (ev.getClasse() == info) {
+                donnees.enregistrerNote(sheida, ev, ev.getMatiere() == java ? 10 : 13);
+            }
+        }
         return donnees;
     }
 
@@ -84,7 +92,6 @@ public class Sauvegarde {
     private void evaluer(Donnees donnees, Matiere m, Classe c,
             Etudiant e1, double devoir1, double examen1,
             Etudiant e2, double devoir2, double examen2) {
-                
         LocalDate date = LocalDate.of(2026, 12, 1);
         int id = donnees.getEvaluations().size() + 1;
         Evaluation devoir = new Devoir(id, "Devoir " + m.getIntitule(), date, Periode.SEMESTRE_1, m, c);
