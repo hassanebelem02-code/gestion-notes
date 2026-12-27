@@ -22,8 +22,8 @@ java -cp out Main
 
 | Rôle | Identifiant | Mot de passe |
 |---|---|---|
-| Administrateur de la scolarité | `admin` | `admin123` |
-| Enseignant | `prof` | `prof123` |
+| Administrateur de la scolarité | `admin` | `groupe3` |
+| Enseignant | `Kaboré` | `Tanguy01` |
 
 ## Données
 
