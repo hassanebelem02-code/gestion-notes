@@ -59,4 +59,13 @@ public class Donnees implements Serializable {
         }
         notes.add(new Note(etudiant, evaluation, valeur));
     }
+
+    /** L'administrateur principal est le premier compte administrateur créé (plus petit numéro). */
+    public boolean estAdministrateurPrincipal(metier.Utilisateur u) {
+        int premier = getUtilisateurs().stream()
+                .filter(x -> x instanceof metier.Administrateur)
+                .mapToInt(metier.Utilisateur::getId)
+                .min().orElse(-1);
+        return u.getId() == premier;
+    }
 }

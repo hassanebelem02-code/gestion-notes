@@ -20,10 +20,16 @@ java -cp out Main
 
 ## Comptes de test
 
+## Comptes de test
+
 | Rôle | Identifiant | Mot de passe |
 |---|---|---|
-| Administrateur de la scolarité | `admin` | `groupe3` |
-| Enseignant | `Kaboré` | `Tanguy01` |
+| Administrateur principal | admin | groupe3 |
+| Agent de scolarité | Baya | Baya01 |
+| Enseignant (Java, Réseaux) | Kaboré | Tanguy01 |
+| Enseignant (Marketing, Communication) | noh | noh001|
+
+Seul l'administrateur principal peut créer et gérer les comptes.
 
 ## Données
 

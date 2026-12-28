@@ -27,6 +27,13 @@ public class FenetrePrincipale extends JFrame {
         JPanel menu = new JPanel(new GridLayout(10, 1, 0, 8));
         menu.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
 
+        // seul l'administrateur principal crée et gère les comptes
+        if (donnees.estAdministrateurPrincipal(utilisateur)) {
+            pages = java.util.Arrays.copyOf(pages, pages.length + 1);
+            pages[pages.length - 1] = "Comptes";
+            setTitle("Gestion des notes - Administrateur principal");
+        }
+
         String accueil = "Bienvenue " + utilisateur.getPrenom() + " " + utilisateur.getNom();
         contenu.add(new JLabel(accueil, SwingConstants.CENTER), "Accueil");
 
@@ -68,6 +75,8 @@ public class FenetrePrincipale extends JFrame {
                 return new PanneauClassement(donnees);
             case "Statistiques":
                 return new PanneauStatistiques(donnees);
+            case "Comptes":
+                return new PanneauComptes(donnees, sauvegarde, utilisateur);
             default:
                 return new JLabel(page + " : écran à construire", SwingConstants.CENTER);
         }

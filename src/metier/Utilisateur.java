@@ -40,6 +40,11 @@ public abstract class Utilisateur implements Serializable {
         }
     }
 
+    public void setNom(String nom) { this.nom = nom; }
+    public void setPrenom(String prenom) { this.prenom = prenom; }
+    public void setLogin(String login) { this.login = login; }
+    public void changerMotDePasse(String nouveau) { this.motDePasse = hacher(nouveau); }
+
     public int getId() { return id; }
     public String getNom() { return nom; }
     public String getPrenom() { return prenom; }

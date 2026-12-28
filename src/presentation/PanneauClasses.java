@@ -94,11 +94,12 @@ public class PanneauClasses extends JPanel {
                 return this;
             }
         });
-        for (Utilisateur u : donnees.getUtilisateurs()) {
-            if (u instanceof Enseignant) {
-                enseignants.addItem((Enseignant) u);
-            }
-        }
+        chargerEnseignants();
+        // un compte créé sur l'écran Comptes apparaît au retour sur cet écran
+        Outils.aLAffichage(this, () -> {
+            chargerEnseignants();
+            viderMatiere();
+        });
 
         JPanel droite = new JPanel(new BorderLayout(5, 5));
         droite.add(champs, BorderLayout.NORTH);
@@ -129,6 +130,15 @@ public class PanneauClasses extends JPanel {
             panneau.add(bouton);
         }
         return panneau;
+    }
+
+    private void chargerEnseignants() {
+        enseignants.removeAllItems();
+        for (Utilisateur u : donnees.getUtilisateurs()) {
+            if (u instanceof Enseignant) {
+                enseignants.addItem((Enseignant) u);
+            }
+        }
     }
 
     private void actualiser() {
