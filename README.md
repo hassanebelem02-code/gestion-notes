@@ -51,3 +51,11 @@ Au premier lancement, des données fictives de démonstration sont créées dans
 - Moyenne générale : pondérée par les coefficients des matières évaluées.
 - Une seule note par étudiant et par évaluation.
 - Admis si la moyenne générale est supérieure ou égale à 10.
+
+## Membres du groupe 3
+
+- Compaoré Inoussa
+- Belem Kiswendsida Hassane
+- Coulibaly Sheïda
+- Diarra Issa
+- Yaogo Charles
