@@ -56,6 +56,6 @@ Au premier lancement, des données fictives de démonstration sont créées dans
 
 - Compaoré Inoussa
 - Belem Kiswendsida Hassane
-- Coulibaly Sheïda
+- Coulibaly Rahïnatou Sheïda
 - Diarra Issa
 - Yaogo Charles
