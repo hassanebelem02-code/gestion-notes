@@ -7,7 +7,7 @@ relevés, classement et statistiques.
 
 ## Prérequis
 
-- JDK 25
+- JDK 11 ou supérieur (développé avec le JDK 25)
 
 ## Lancement
 
