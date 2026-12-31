@@ -54,8 +54,7 @@ Au premier lancement, des données fictives de démonstration sont créées dans
 
 ## Membres du groupe 3
 
-- Compaoré Inoussa : 	
-Diagramme de cas d’utilisation et descriptions
+- Compaoré Inoussa 
 - Belem Kiswendsida Hassane
 - Coulibaly Rahïnatou Sheïda : Règles de gestion
 - Diarra Issa
