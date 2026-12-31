@@ -56,6 +56,6 @@ Au premier lancement, des données fictives de démonstration sont créées dans
 
 - Compaoré Inoussa
 - Belem Kiswendsida Hassane
-- Coulibaly Rahïnatou Sheïda
+- Coulibaly Rahïnatou Sheïda : Règles de gestion
 - Diarra Issa
 - Yaogo Charles
