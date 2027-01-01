@@ -1,0 +1,4 @@
+- Sauvegarde des données dans data/notes.dat.
+- Gestion des évaluations : devoirs et examens.
+- Saisie des notes de 0 à 20.
+- Difficultés rencontrées et solutions.
